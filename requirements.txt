@@ -1,0 +1,7 @@
+streamlit
+speechrecognition
+pyttsx3
+whisper
+transformers
+torch
+numpy
